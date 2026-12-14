@@ -24,4 +24,4 @@ This account hosts work repositories for A3D Software. Most of them are private.
 
 ---
 
-**Personal projects:** [@DannielLima](https://github.com/karloslimx)
+**Personal projects:** [@karloslimx](https://github.com/karloslimx)
