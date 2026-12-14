@@ -6,11 +6,11 @@
 
 # Karlos Lima
 
-<sub>Software Developer at <strong>A3D Software</strong></sub>
+<sub>Software Developer at <strong>W3 Software</strong></sub>
 
 <br><br>
 
-<escape><img src="https://img.shields.io/badge/ A3D_SOFTWARE-161616?style=flat-square&labelColor=161616&color=0F62FE" alt="A3D Software" /></escape>
+<escape><img src="https://img.shields.io/badge/W3_SOFTWARE-161616?style=flat-square&labelColor=161616&color=0F62FE" alt="W3 Software" /></escape>
 <escape><img src="https://img.shields.io/badge/WORK_ACCOUNT-161616?style=flat-square&labelColor=161616&color=525252" alt="Work Account" /></escape>
 
 </div>
@@ -21,9 +21,9 @@
 
 ### About
 
-Software Developer at **A3D Software**.
+Software Developer at **W3 Software**.
 
-This account hosts work repositories for A3D Software. Most of them are private.
+This account hosts work repositories for W3 Software. Most of them are private.
 
 ### Technology stack
 
@@ -79,7 +79,15 @@ This account hosts work repositories for A3D Software. Most of them are private.
 <sub>Personal projects</sub>
 
 <a href="https://github.com/karloslimx">
-<img src="https://img.shields.io/badge/@karloslimx-0F62FE?style=flat-square&labelColor=161616" alt="Personal GitHub" />
+<escape><img src="https://img.shields.io/badge/@karloslimx-0F62FE?style=flat-square&labelColor=161616&logo=github&logoColor=FFFFFF" alt="Personal GitHub" /></escape>
+</a>
+
+<br><br>
+
+<sub>Social</sub>
+
+<a href="https://www.instagram.com/w3.software/">
+<escape><img src="https://img.shields.io/badge/@w3.software-161616?style=flat-square&labelColor=161616&color=525252&logo=instagram&logoColor=FFFFFF" alt="W3 Software Instagram" /></escape>
 </a>
 
 <br><br>
